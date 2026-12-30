@@ -1,0 +1,10 @@
+# Discharging a spin battery without knowing its axis
+
+> A single fixed n-spin unitary attains worst-axis discharge regret within 1/(n+1) of optimal for all qubit spectra, yielding (ln n)/β + O(1) at fixed positive finite β.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — How many energy slots does an entire orbit occupy?
+- [Learning route](learning/README.md) — What changes under a rotation of the eigenbasis?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
