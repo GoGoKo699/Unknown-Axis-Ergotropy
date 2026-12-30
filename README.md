@@ -18,6 +18,12 @@ Read the [model and proof](science/result.md) or follow the [30 learning milesto
 
 [Sources and connections](references/README.md) · [How to check the calculation](verification/README.md)
 
+## Discharging spins with an unknown axis
+
+For fixed positive finite temperature, depth d on a line incurs worst-axis mean energy regret of order n ln(d)/(βd) when d grows sublinearly. The circuit uses physical inputs for all its workspace.
+
+[Derivation](science/local-discharge.md) · [Phase-Blind-Work-Extraction](https://github.com/GoGoKo699/Phase-Blind-Work-Extraction)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
