@@ -78,4 +78,10 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M30** · Reproduce the finite regret and crossover calculations.
 
+**Application.** Use subadditivity against the thermal product to charge axis information on disjoint intervals. [Check the argument](../science/local-discharge.md).
+
 [Return to the result](../README.md)
+
+## Discharging spins with an unknown axis
+
+Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, Chapters 5 and 7. Use subadditivity against the thermal product to charge axis information on disjoint intervals. Then follow the [joint argument](../science/local-discharge.md).
