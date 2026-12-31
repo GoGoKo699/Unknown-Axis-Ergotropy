@@ -85,3 +85,9 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 ## Discharging spins with an unknown axis
 
 Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, Chapters 5 and 7. Use subadditivity against the thermal product to charge axis information on disjoint intervals. Then follow the [joint argument](../science/local-discharge.md).
+
+## How much is a coarse direction worth?
+
+If a tip narrows the axis to an angular cap of radius M^(−1/2), why can a global reordering beat the residual energy n/M of a simple rotation?
+
+[Starting result](../science/result.md) · [Solution](../science/axis-advice.md) · [Finite example](../verification/check_axis_advice.py)

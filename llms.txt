@@ -8,3 +8,8 @@
 - [Related work](references/README.md)
 - [Reproduction](verification/README.md)
 - [Code](verification/check.py)
+
+## How much is a coarse direction worth?
+
+- [Argument and assumptions](science/axis-advice.md) — With M possible classical tips about the common spin axis, optimal worst-axis mean regret at fixed positive inverse temperature β is ln(max(1,n/M))/β up to bounded additive error.
+- [Finite example](verification/check_axis_advice.py) — Builds spin rotations and orders all 256 basis labels at three cap scales. It checks normalization, the conditional excitation estimate and passivity, without fitting a logarithmic coefficient.

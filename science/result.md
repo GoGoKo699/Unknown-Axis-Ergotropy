@@ -136,3 +136,7 @@ The controller is specified by a spin decomposition, a rectangular entangled bas
 [Phase-Blind Work Extraction](https://github.com/GoGoKo699/Phase-Blind-Work-Extraction/tree/7d9f305cf333627807fa35c09eedf6cdddf119f3) charges local circuit depth for a pure equatorial source. [Universal Quantum Work](https://github.com/GoGoKo699/Universal-Quantum-Work/tree/3fb8e9dca2eaec4c1ab449323820c2f97251c15b) uses thermal operations with a battery. [Collective Fluctuation Work](https://github.com/GoGoKo699/Collective-Fluctuation-Work/tree/30c7890d48cba0034389470be332baa5c4ec7dfd) restricts control to permutation-invariant unitaries. The present basis change explicitly uses multiplicity spaces, which that symmetry would prevent.
 
 The [reproduction script](../verification/check.py) checks rectangular basis populations against an arbitrary complex spin matrix and computes the Haar lower energy by exact integer slot counts.
+
+## How much is a coarse direction worth?
+
+With M possible classical tips about the common spin axis, optimal worst-axis mean regret at fixed positive inverse temperature β is ln(max(1,n/M))/β up to bounded additive error. See the [derivation and assumptions](axis-advice.md).
