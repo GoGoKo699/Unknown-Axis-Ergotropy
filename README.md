@@ -24,6 +24,12 @@ For fixed positive finite temperature, depth d on a line incurs worst-axis mean 
 
 [Derivation](science/local-discharge.md) · [Phase-Blind-Work-Extraction](https://github.com/GoGoKo699/Phase-Blind-Work-Extraction)
 
+## How much is a coarse direction worth?
+
+With M possible classical tips about the common spin axis, optimal worst-axis mean regret at fixed positive inverse temperature β is ln(max(1,n/M))/β up to bounded additive error.
+
+[Proof and scope](science/axis-advice.md) · [Reproduce the calculation](verification/README.md#axis-advice)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
